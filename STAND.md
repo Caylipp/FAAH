@@ -1,4 +1,4 @@
-Stand: 2026-11-28
+Stand: 2026-12-04
 
 # FAAH – Stand
 
@@ -10,7 +10,7 @@ Kleine iOS-Soundboard-App (SwiftUI, ein Knopf spielt `faah.mp3`, XcodeGen `proje
 
 ## Nächste Schritte
 1. IPA-Workflow oder lokalen Bau prüfen, App auf dem iPhone ausprobieren (ungeprüft).
-2. README mit einer Beschreibung füllen; Leitstand-Eintrag („Nur eine leere README“) anpassen.
+2. ~~README füllen~~ erledigt 2026-12-04 (README beschreibt Aufbau und IPA-Weg; CI-Bau grün).
 
 ## Offene Fragen an Philipp
 - Wird die App noch gebraucht, oder kann das Repo ruhen?
